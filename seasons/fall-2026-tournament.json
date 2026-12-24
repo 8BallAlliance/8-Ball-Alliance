@@ -1,0 +1,1065 @@
+{
+ "title": "Fall 2026 Individual Tournament",
+ "when": "Saturday, Dec 19 · Final results",
+ "races": {
+  "A": 4,
+  "B": 3,
+  "C": 2
+ },
+ "seedingNote": "Final field and seeding, using final Fall 2026 standings (through Week 14, 12/9/26). Seeded by Fall 2026 win %; ties go to the higher handicap this season. Class comes from Career HCP (A 7.00+, B 5.00–6.99, C 4.99 and lower).",
+ "draft": false,
+ "draftTitle": "DRAFT — SEEDS AND TIMES NOT FINAL",
+ "draftNote": "Field from the captains' roll call on 12/2, updated 12/7 (Bernie W and Kristy C out; Jeff W and Kenny Z in). Seeds use standings through Week 13 and will change after the 12/9 league night; classes, races, matchups and times may shift with them. If you're playing and don't see your name, or see it in error, tell your captain.",
+ "status": "",
+ "updated": "12/19/26 9:08 PM · Final results",
+ "players": [
+  {
+   "seed": 1,
+   "name": "JIM S",
+   "team": "Droopy's (Rat)",
+   "cls": "A",
+   "won": 45,
+   "lost": 19,
+   "winpct": 0.7031,
+   "avg": 7.717,
+   "career": 7.717,
+   "paid": true
+  },
+  {
+   "seed": 2,
+   "name": "ED B",
+   "team": "WAC 2 (Ed)",
+   "cls": "A",
+   "won": 23,
+   "lost": 11,
+   "winpct": 0.6765,
+   "avg": 7.708,
+   "career": 7.743,
+   "paid": true
+  },
+  {
+   "seed": 3,
+   "name": "MIKE R",
+   "team": "Boston Vets 1 (Raz)",
+   "cls": "A",
+   "won": 44,
+   "lost": 26,
+   "winpct": 0.6286,
+   "avg": 7.064,
+   "career": 7.171,
+   "paid": true
+  },
+  {
+   "seed": 4,
+   "name": "KEITH G",
+   "team": "Market Street (Pooch)",
+   "cls": "A",
+   "won": 34,
+   "lost": 23,
+   "winpct": 0.5965,
+   "avg": 7.195,
+   "career": 7.448,
+   "paid": true
+  },
+  {
+   "seed": 5,
+   "name": "AL K",
+   "team": "WAC 2 (Ed)",
+   "cls": "A",
+   "won": 35,
+   "lost": 24,
+   "winpct": 0.5932,
+   "avg": 7.02,
+   "career": 7.037,
+   "paid": true
+  },
+  {
+   "seed": 6,
+   "name": "JAMIE C",
+   "team": "Boston Vets 2 (Jamie)",
+   "cls": "A",
+   "won": 34,
+   "lost": 24,
+   "winpct": 0.5862,
+   "avg": 6.904,
+   "career": 7.428,
+   "paid": true
+  },
+  {
+   "seed": 7,
+   "name": "VOLT H",
+   "team": "Boston Vets 1 (Raz)",
+   "cls": "B",
+   "won": 41,
+   "lost": 29,
+   "winpct": 0.5857,
+   "avg": 6.866,
+   "career": 6.934,
+   "paid": true
+  },
+  {
+   "seed": 8,
+   "name": "ARON S",
+   "team": "Italian Club Baldwin (Mike)",
+   "cls": "A",
+   "won": 33,
+   "lost": 26,
+   "winpct": 0.5593,
+   "avg": 7.292,
+   "career": 7.292,
+   "paid": true
+  },
+  {
+   "seed": 9,
+   "name": "DAN S",
+   "team": "Boston Vets 3 (Nick)",
+   "cls": "B",
+   "won": 39,
+   "lost": 31,
+   "winpct": 0.5571,
+   "avg": 6.596,
+   "career": 6.596,
+   "paid": true
+  },
+  {
+   "seed": 10,
+   "name": "MIKE D",
+   "team": "Italian Club Baldwin (Mike)",
+   "cls": "B",
+   "won": 38,
+   "lost": 31,
+   "winpct": 0.5507,
+   "avg": 6.424,
+   "career": 6.424,
+   "paid": true
+  },
+  {
+   "seed": 11,
+   "name": "CLYDE W",
+   "team": "WAC 1 (Bernie)",
+   "cls": "A",
+   "won": 38,
+   "lost": 32,
+   "winpct": 0.5429,
+   "avg": 6.868,
+   "career": 7.047,
+   "paid": true
+  },
+  {
+   "seed": 12,
+   "name": "JIM L",
+   "team": "WAC 2 (Ed)",
+   "cls": "B",
+   "won": 16,
+   "lost": 14,
+   "winpct": 0.5333,
+   "avg": 6.9,
+   "career": 6.9,
+   "paid": true
+  },
+  {
+   "seed": 13,
+   "name": "HECTOR P",
+   "team": "Market Street (Pooch)",
+   "cls": "B",
+   "won": 37,
+   "lost": 33,
+   "winpct": 0.5286,
+   "avg": 6.622,
+   "career": 6.632,
+   "paid": true
+  },
+  {
+   "seed": 14,
+   "name": "RAZ S",
+   "team": "Boston Vets 1 (Raz)",
+   "cls": "B",
+   "won": 36,
+   "lost": 34,
+   "winpct": 0.5143,
+   "avg": 6.395,
+   "career": 6.586,
+   "paid": true
+  },
+  {
+   "seed": 15,
+   "name": "MILKMAN M",
+   "team": "Boston Vets 3 (Nick)",
+   "cls": "B",
+   "won": 35,
+   "lost": 35,
+   "winpct": 0.5,
+   "avg": 6.751,
+   "career": 6.379,
+   "paid": true
+  },
+  {
+   "seed": 16,
+   "name": "RICK S",
+   "team": "WAC 2 (Ed)",
+   "cls": "B",
+   "won": 29,
+   "lost": 34,
+   "winpct": 0.4603,
+   "avg": 6.307,
+   "career": 6.23,
+   "paid": true
+  },
+  {
+   "seed": 17,
+   "name": "YUBBA C",
+   "team": "Droopy's (Rat)",
+   "cls": "B",
+   "won": 26,
+   "lost": 34,
+   "winpct": 0.4333,
+   "avg": 6.417,
+   "career": 6.294,
+   "paid": true
+  },
+  {
+   "seed": 18,
+   "name": "KENNY Z",
+   "team": "Boston Vets 3 (Nick)",
+   "cls": "B",
+   "won": 28,
+   "lost": 37,
+   "winpct": 0.4308,
+   "avg": 5.856,
+   "career": 5.899,
+   "paid": true
+  },
+  {
+   "seed": 19,
+   "name": "POOCH P",
+   "team": "Market Street (Pooch)",
+   "cls": "B",
+   "won": 30,
+   "lost": 40,
+   "winpct": 0.4286,
+   "avg": 5.975,
+   "career": 6.174,
+   "paid": true
+  },
+  {
+   "seed": 20,
+   "name": "NICK P",
+   "team": "Boston Vets 3 (Nick)",
+   "cls": "B",
+   "won": 29,
+   "lost": 41,
+   "winpct": 0.4143,
+   "avg": 5.775,
+   "career": 6.271,
+   "paid": true
+  },
+  {
+   "seed": 22,
+   "name": "KEN D",
+   "team": "WAC 2 (Ed)",
+   "cls": "C",
+   "won": 11,
+   "lost": 29,
+   "winpct": 0.275,
+   "avg": 4.84,
+   "career": 4.825,
+   "paid": true
+  },
+  {
+   "seed": 23,
+   "name": "LOU B",
+   "team": "Italian Club Baldwin (Mike)",
+   "cls": "B",
+   "won": 4,
+   "lost": 11,
+   "winpct": 0.2667,
+   "avg": 5.534,
+   "career": 5.534,
+   "paid": true
+  },
+  {
+   "seed": 24,
+   "name": "EDDIE S",
+   "team": "Boston Vets 2 (Jamie)",
+   "cls": "B",
+   "won": 30,
+   "lost": 25,
+   "winpct": 0.5455,
+   "avg": 6.724,
+   "career": 6.451,
+   "paid": true
+  }
+ ],
+ "matches": [
+  {
+   "id": "P1",
+   "round": "Play-In",
+   "venue": "Droopy's",
+   "time": "12:00",
+   "p1": {
+    "seed": 16
+   },
+   "p2": {
+    "seed": 17
+   },
+   "winner": "RICK S",
+   "done": "12:45"
+  },
+  {
+   "id": "P8",
+   "round": "Play-In",
+   "venue": "Droopy's",
+   "time": "14:00",
+   "p1": {
+    "seed": 9
+   },
+   "p2": {
+    "seed": 24
+   },
+   "winner": "DAN S",
+   "done": "14:21"
+  },
+  {
+   "id": "P4",
+   "round": "Play-In",
+   "venue": "Boston Vets",
+   "time": "12:00",
+   "p1": {
+    "seed": 13
+   },
+   "p2": {
+    "seed": 20
+   },
+   "winner": "HECTOR P",
+   "done": "12:32"
+  },
+  {
+   "id": "P2",
+   "round": "Play-In",
+   "venue": "Italian Club",
+   "time": "12:00",
+   "p1": {
+    "seed": 15
+   },
+   "p2": {
+    "seed": 18
+   },
+   "winner": "KENNY Z",
+   "done": "13:17"
+  },
+  {
+   "id": "P7",
+   "round": "Play-In",
+   "venue": "Italian Club",
+   "time": "12:00",
+   "p1": {
+    "seed": 10
+   },
+   "p2": {
+    "seed": 23
+   },
+   "winner": "LOU B",
+   "done": "12:29"
+  },
+  {
+   "id": "P3",
+   "round": "Play-In",
+   "venue": "Boston Vets",
+   "time": "12:00",
+   "p1": {
+    "seed": 14
+   },
+   "p2": {
+    "seed": 19
+   },
+   "winner": "POOCH P",
+   "done": "12:51"
+  },
+  {
+   "id": "P6",
+   "round": "Play-In",
+   "venue": "Boston Vets",
+   "time": "14:15",
+   "p1": {
+    "seed": 11
+   },
+   "p2": {
+    "seed": 22
+   },
+   "winner": "CLYDE W",
+   "done": "15:41"
+  },
+  {
+   "id": "M1",
+   "round": "Round of 16",
+   "venue": "Droopy's",
+   "time": "12:45",
+   "p1": {
+    "seed": 1
+   },
+   "p2": {
+    "w": "P1"
+   },
+   "winner": "JIM S",
+   "done": "13:28"
+  },
+  {
+   "id": "M2",
+   "round": "Round of 16",
+   "venue": "Droopy's",
+   "time": "15:00",
+   "p1": {
+    "seed": 8
+   },
+   "p2": {
+    "w": "P8"
+   },
+   "winner": "ARON S",
+   "done": "15:54"
+  },
+  {
+   "id": "M3",
+   "round": "Round of 16",
+   "venue": "Boston Vets",
+   "time": "12:45",
+   "p1": {
+    "seed": 4
+   },
+   "p2": {
+    "w": "P4"
+   },
+   "winner": "HECTOR P",
+   "done": "13:03"
+  },
+  {
+   "id": "M4",
+   "round": "Round of 16",
+   "venue": "Boston Vets",
+   "time": "15:00",
+   "p1": {
+    "seed": 5
+   },
+   "p2": {
+    "seed": 12
+   },
+   "winner": "AL K",
+   "done": "16:07"
+  },
+  {
+   "id": "M5",
+   "round": "Round of 16",
+   "venue": "Italian Club",
+   "time": "12:45",
+   "p1": {
+    "seed": 2
+   },
+   "p2": {
+    "w": "P2"
+   },
+   "winner": "KENNY Z",
+   "done": "14:26"
+  },
+  {
+   "id": "M6",
+   "round": "Round of 16",
+   "venue": "Italian Club",
+   "time": "13:00",
+   "p1": {
+    "seed": 7
+   },
+   "p2": {
+    "w": "P7"
+   },
+   "winner": "VOLT H",
+   "done": "13:58"
+  },
+  {
+   "id": "M7",
+   "round": "Round of 16",
+   "venue": "Boston Vets",
+   "time": "13:00",
+   "p1": {
+    "seed": 3
+   },
+   "p2": {
+    "w": "P3"
+   },
+   "winner": "POOCH P",
+   "done": "14:12"
+  },
+  {
+   "id": "M8",
+   "round": "Round of 16",
+   "venue": "Boston Vets",
+   "time": "15:15",
+   "p1": {
+    "seed": 6
+   },
+   "p2": {
+    "w": "P6"
+   },
+   "winner": "JAMIE C",
+   "done": "17:03"
+  },
+  {
+   "id": "M9",
+   "round": "Quarterfinal",
+   "venue": "Droopy's",
+   "time": "16:15",
+   "p1": {
+    "w": "M1"
+   },
+   "p2": {
+    "w": "M2"
+   },
+   "winner": "JIM S",
+   "done": "17:35"
+  },
+  {
+   "id": "M10",
+   "round": "Quarterfinal",
+   "venue": "Boston Vets",
+   "time": "16:15",
+   "p1": {
+    "w": "M3"
+   },
+   "p2": {
+    "w": "M4"
+   },
+   "winner": "HECTOR P",
+   "done": "17:09"
+  },
+  {
+   "id": "M11",
+   "round": "Quarterfinal",
+   "venue": "Italian Club",
+   "time": "13:45",
+   "p1": {
+    "w": "M5"
+   },
+   "p2": {
+    "w": "M6"
+   },
+   "winner": "VOLT H",
+   "done": "15:11"
+  },
+  {
+   "id": "M12",
+   "round": "Quarterfinal",
+   "venue": "Boston Vets",
+   "time": "16:15",
+   "p1": {
+    "w": "M7"
+   },
+   "p2": {
+    "w": "M8"
+   },
+   "winner": "JAMIE C",
+   "done": "17:51"
+  },
+  {
+   "id": "SF1",
+   "round": "Semifinal",
+   "venue": "Boston Vets",
+   "time": "17:45",
+   "p1": {
+    "w": "M9"
+   },
+   "p2": {
+    "w": "M10"
+   },
+   "winner": "JIM S",
+   "done": "18:57"
+  },
+  {
+   "id": "SF2",
+   "round": "Semifinal",
+   "venue": "Boston Vets",
+   "time": "17:30",
+   "p1": {
+    "w": "M11"
+   },
+   "p2": {
+    "w": "M12"
+   },
+   "winner": "JAMIE C",
+   "done": "18:50"
+  },
+  {
+   "id": "WF",
+   "round": "Winners Final",
+   "venue": "Boston Vets",
+   "time": "19:00",
+   "p1": {
+    "w": "SF1"
+   },
+   "p2": {
+    "w": "SF2"
+   },
+   "winner": "JAMIE C",
+   "done": "20:08"
+  },
+  {
+   "id": "L1",
+   "round": "Losers – at venue",
+   "venue": "Boston Vets",
+   "time": "12:45",
+   "p1": {
+    "l": "P4"
+   },
+   "p2": {
+    "l": "P3"
+   },
+   "single": true,
+   "winner": "RAZ S",
+   "done": "13:11"
+  },
+  {
+   "id": "L2",
+   "round": "Losers – at venue",
+   "venue": "Boston Vets",
+   "time": "13:45",
+   "p1": {
+    "w": "L1"
+   },
+   "p2": {
+    "l": "M3"
+   },
+   "single": true,
+   "winner": "RAZ S",
+   "done": "13:12"
+  },
+  {
+   "id": "L3",
+   "round": "Losers – at venue",
+   "venue": "Boston Vets",
+   "time": "14:00",
+   "p1": {
+    "l": "M7"
+   },
+   "p2": {
+    "w": "L2"
+   },
+   "single": true,
+   "winner": "MIKE R",
+   "done": "14:30"
+  },
+  {
+   "id": "L5",
+   "round": "Losers – at venue",
+   "venue": "Boston Vets",
+   "time": "15:00",
+   "p1": {
+    "l": "P6"
+   },
+   "p2": {
+    "w": "L3"
+   },
+   "single": true,
+   "winner": "MIKE R",
+   "done": "15:50"
+  },
+  {
+   "id": "L6",
+   "round": "Losers – at venue",
+   "venue": "Boston Vets",
+   "time": "16:00",
+   "p1": {
+    "w": "L5"
+   },
+   "p2": {
+    "l": "M4"
+   },
+   "single": true,
+   "winner": "JIM L",
+   "done": "16:29"
+  },
+  {
+   "id": "L7",
+   "round": "Losers – at venue",
+   "venue": "Boston Vets",
+   "time": "17:15",
+   "p1": {
+    "l": "M8"
+   },
+   "p2": {
+    "l": "M10"
+   },
+   "single": true,
+   "winner": "AL K",
+   "done": "17:25"
+  },
+  {
+   "id": "L8",
+   "round": "Losers – at venue",
+   "venue": "Boston Vets",
+   "time": "17:15",
+   "p1": {
+    "w": "L6"
+   },
+   "p2": {
+    "l": "M12"
+   },
+   "single": true,
+   "winner": "POOCH P",
+   "done": "18:25"
+  },
+  {
+   "id": "L9",
+   "round": "Losers – at venue",
+   "venue": "Droopy's",
+   "time": "13:45",
+   "p1": {
+    "l": "P1"
+   },
+   "p2": {
+    "l": "M1"
+   },
+   "single": true,
+   "winner": "RICK S",
+   "done": "13:38"
+  },
+  {
+   "id": "L10",
+   "round": "Losers – at venue",
+   "venue": "Droopy's",
+   "time": "14:45",
+   "p1": {
+    "w": "L9"
+   },
+   "p2": {
+    "l": "P8"
+   },
+   "single": true,
+   "winner": "EDDIE S",
+   "done": "15:30"
+  },
+  {
+   "id": "L11",
+   "round": "Losers – at venue",
+   "venue": "Droopy's",
+   "time": "16:00",
+   "p1": {
+    "w": "L10"
+   },
+   "p2": {
+    "l": "M2"
+   },
+   "single": true,
+   "winner": "DAN S",
+   "done": "15:57"
+  },
+  {
+   "id": "L12",
+   "round": "Losers – at venue",
+   "venue": "Droopy's",
+   "time": "17:15",
+   "p1": {
+    "w": "L11"
+   },
+   "p2": {
+    "l": "M9"
+   },
+   "single": true,
+   "winner": "DAN S",
+   "done": "17:48"
+  },
+  {
+   "id": "L13",
+   "round": "Losers – at venue",
+   "venue": "Italian Club",
+   "time": "12:45",
+   "p1": {
+    "l": "P7"
+   },
+   "p2": {
+    "l": "P2"
+   },
+   "single": true,
+   "winner": "MILKMAN M",
+   "done": "14:16"
+  },
+  {
+   "id": "L14",
+   "round": "Losers – at venue",
+   "venue": "Italian Club",
+   "time": "13:45",
+   "p1": {
+    "w": "L13"
+   },
+   "p2": {
+    "l": "M5"
+   },
+   "single": true,
+   "winner": "MILKMAN M",
+   "done": "14:30"
+  },
+  {
+   "id": "L15",
+   "round": "Losers – at venue",
+   "venue": "Italian Club",
+   "time": "14:00",
+   "p1": {
+    "l": "M6"
+   },
+   "p2": {
+    "w": "L14"
+   },
+   "single": true,
+   "winner": "MILKMAN M",
+   "done": "14:45"
+  },
+  {
+   "id": "L16",
+   "round": "Losers – at venue",
+   "venue": "Italian Club",
+   "time": "14:45",
+   "p1": {
+    "w": "L15"
+   },
+   "p2": {
+    "l": "M11"
+   },
+   "single": true,
+   "winner": "MILKMAN M",
+   "done": "15:24"
+  },
+  {
+   "id": "L17",
+   "round": "Losers – Boston Vets",
+   "venue": "Boston Vets",
+   "time": "17:30",
+   "p1": {
+    "w": "L7"
+   },
+   "p2": {
+    "w": "L8"
+   },
+   "single": true,
+   "winner": "AL K",
+   "done": "19:07"
+  },
+  {
+   "id": "L18",
+   "round": "Losers – Boston Vets",
+   "venue": "Boston Vets",
+   "time": "18:30",
+   "p1": {
+    "w": "L16"
+   },
+   "p2": {
+    "w": "L12"
+   },
+   "single": true,
+   "winner": "MILKMAN M",
+   "done": "18:09"
+  },
+  {
+   "id": "L19",
+   "round": "Losers – Boston Vets",
+   "venue": "Boston Vets",
+   "time": "18:45",
+   "p1": {
+    "w": "L17"
+   },
+   "p2": {
+    "l": "SF2"
+   },
+   "single": true,
+   "winner": "AL K",
+   "done": "19:28"
+  },
+  {
+   "id": "L20",
+   "round": "Losers – Boston Vets",
+   "venue": "Boston Vets",
+   "time": "18:45",
+   "p1": {
+    "w": "L18"
+   },
+   "p2": {
+    "l": "SF1"
+   },
+   "single": true,
+   "winner": "MILKMAN M",
+   "done": "19:15"
+  },
+  {
+   "id": "L21",
+   "round": "Losers – Boston Vets",
+   "venue": "Boston Vets",
+   "time": "19:00",
+   "p1": {
+    "w": "L19"
+   },
+   "p2": {
+    "w": "L20"
+   },
+   "single": true,
+   "winner": "MILKMAN M",
+   "done": "19:51"
+  },
+  {
+   "id": "LF",
+   "round": "Losers Final",
+   "venue": "Boston Vets",
+   "time": "20:00",
+   "p1": {
+    "w": "L21"
+   },
+   "p2": {
+    "l": "WF"
+   },
+   "single": true,
+   "winner": "JIM S",
+   "done": "20:25"
+  },
+  {
+   "id": "FINAL",
+   "round": "Final",
+   "venue": "Boston Vets",
+   "time": "20:15",
+   "p1": {
+    "w": "WF"
+   },
+   "p2": {
+    "w": "LF"
+   },
+   "table": 1,
+   "winner": "JAMIE C",
+   "done": "21:08"
+  },
+  {
+   "id": "FINAL2",
+   "round": "Final – Sudden Death",
+   "venue": "Boston Vets",
+   "table": 1,
+   "time": "21:15",
+   "p1": {
+    "w": "WF"
+   },
+   "p2": {
+    "w": "LF"
+   },
+   "single": true,
+   "ifNeeded": true
+  }
+ ],
+ "payouts": [
+  {
+   "place": "1st",
+   "amount": 250,
+   "who": {
+    "champ": 1
+   }
+  },
+  {
+   "place": "2nd",
+   "amount": 125,
+   "who": {
+    "runner": 1
+   }
+  },
+  {
+   "place": "3rd",
+   "amount": 75,
+   "who": {
+    "l": "LF"
+   }
+  },
+  {
+   "place": "4th",
+   "amount": 50,
+   "who": {
+    "l": "L21"
+   }
+  },
+  {
+   "place": "5th",
+   "amount": 20,
+   "who": {
+    "l": "L19"
+   }
+  },
+  {
+   "place": "6th",
+   "amount": 20,
+   "who": {
+    "l": "L20"
+   }
+  },
+  {
+   "place": "7th",
+   "amount": 20,
+   "who": {
+    "l": "L17"
+   }
+  },
+  {
+   "place": "8th",
+   "amount": 20,
+   "who": {
+    "l": "L18"
+   }
+  }
+ ],
+ "payoutNote": "Paid by order of elimination. 1st–4th from league dues; 5th–8th from entry fees.",
+ "draftTag": "DRAFT",
+ "_archived": {
+  "chips": [
+   "Double elimination",
+   "No handicaps",
+   "Winners bracket: race to A 4 · B 3 · C 2",
+   "Losers bracket: 1 game",
+   "$10 entry",
+   "Paying 8 places",
+   "Semis, Finals at Boston Vets"
+  ],
+  "rules": [
+   "Double elimination. Lose once and you move to the losers bracket. Lose twice and you're out.",
+   "Who breaks: the better seed (lower seed number) breaks the first game of every match. After that, players alternate the break.",
+   "Winners bracket: race to a set number of wins, by class — Class A 4, Class B 3, Class C 2. No handicaps.",
+   "Losers bracket: every match is one game. Win and move on; lose and you're out.",
+   "Final: winners-bracket champion vs. losers-bracket champion, raced like the winners bracket. If the losers-bracket champion wins, one more game decides it (sudden death).",
+   "League rules apply to anything not covered here.",
+   "No coaching — from anyone, at any time, during the tournament."
+  ],
+  "notice": {
+   "title": "Food is NOT included in the entry fee",
+   "text": "Here's what each venue has so far. Plan accordingly.",
+   "items": [
+    [
+     "Italian Club",
+     "🌭🥔🥗 Hot dogs, kielbasa and sauerkraut, buns and potato salad. Free to players; donations accepted."
+    ],
+    [
+     "Boston Vets",
+     "🌭🥔🥗 Hot dogs, buns and potato salad. Free to players — tip your bartender a little extra if you like."
+    ],
+    [
+     "Droopy's",
+     "Kitchen closed. Bring your own drinks and food, or feel free to order in."
+    ]
+   ]
+  }
+ },
+ "compact": false,
+ "rules": [
+  "Double elimination. Lose once and you move to the losers bracket. Lose twice and you're out.",
+  "Who breaks: the better seed (lower seed number) breaks the first game of every match. After that, players alternate the break.",
+  "Winners bracket: race to a set number of wins, by class — Class A 4, Class B 3, Class C 2. No handicaps.",
+  "Losers bracket: every match is one game. Win and move on; lose and you're out.",
+  "Final: winners-bracket champion vs. losers-bracket champion, raced like the winners bracket. If the losers-bracket champion wins, one more game decides it (sudden death).",
+  "League rules apply to anything not covered here.",
+  "No coaching — from anyone, at any time, during the tournament."
+ ],
+ "chips": [
+  "Double elimination",
+  "No handicaps",
+  "Winners bracket: race to A 4 · B 3 · C 2",
+  "Losers bracket: 1 game",
+  "$10 entry",
+  "Paying 8 places",
+  "Semis, Finals at Boston Vets"
+ ]
+}

@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//8 Ball Alliance//Schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Boston Vets 3 (Nick)
+BEGIN:VEVENT
+UID:b904de3e-a1bb-5147-b0db-db103c8a0760@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270107T000000Z
+DTEND:20270107T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 1
+SUMMARY:WAC 1 (Bernie) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:e23175e1-3432-5b58-a3d7-dc92ae714cf3@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270114T000000Z
+DTEND:20270114T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 2
+SUMMARY:Boston Vets 3 (Nick) at Boston Vets 2 (Jamie)
+END:VEVENT
+BEGIN:VEVENT
+UID:72f8a7d9-5c69-5103-80cb-1e9bc58b5b1a@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270121T000000Z
+DTEND:20270121T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 3
+SUMMARY:Droopy's (Rat) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:08831fee-33f9-5b7e-b83a-ddf13481b084@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270128T000000Z
+DTEND:20270128T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 4
+SUMMARY:WAC 2 (Ed) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:ff8f014f-3414-5f86-a28a-f2b75756c82a@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270204T000000Z
+DTEND:20270204T030000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 5
+SUMMARY:Boston Vets 3 (Nick) at Italian Club Baldwin (Mike)
+END:VEVENT
+BEGIN:VEVENT
+UID:578933af-731b-5bdb-9057-0ae27021a494@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270211T000000Z
+DTEND:20270211T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 6
+SUMMARY:Market Street (Pooch) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:22b24de7-492b-5166-a058-a55290bf6483@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270218T000000Z
+DTEND:20270218T030000Z
+LOCATION:Blaine Hill BBQ @ Rostraver Airport\, 503 Airport Rd\, N Belle Ve
+ rnon\, PA 15012
+DESCRIPTION:8 Ball Alliance\, Week 7
+SUMMARY:Boston Vets 3 (Nick) at Droopy's (Rat)
+END:VEVENT
+BEGIN:VEVENT
+UID:47062134-25e6-5669-b2a2-f9d538dfeaac@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270225T000000Z
+DTEND:20270225T030000Z
+LOCATION:Wilson American Citizens Club\, 500 N State St\, Clairton\, PA 15
+ 025
+DESCRIPTION:8 Ball Alliance\, Week 8
+SUMMARY:Boston Vets 3 (Nick) at WAC 2 (Ed)
+END:VEVENT
+BEGIN:VEVENT
+UID:85abdb13-4d54-5a1b-b6e8-f8cdbfee3e8e@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270304T000000Z
+DTEND:20270304T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 9
+SUMMARY:Italian Club Baldwin (Mike) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:59d17090-30f8-56e9-b1e5-a4b1a817265a@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270311T000000Z
+DTEND:20270311T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 10
+SUMMARY:Boston Vets 2 (Jamie) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:6a7b922c-a755-577a-a16d-8813a7cc30b0@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270317T230000Z
+DTEND:20270318T020000Z
+LOCATION:Market Street Saloon\, 100 S 2nd Ave\, Elizabeth\, PA 15037
+DESCRIPTION:8 Ball Alliance\, Week 11
+SUMMARY:Boston Vets 3 (Nick) at Market Street (Pooch)
+END:VEVENT
+BEGIN:VEVENT
+UID:632ceac3-1342-5a86-9b58-f2e5d22c6f63@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270324T230000Z
+DTEND:20270325T020000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 12
+SUMMARY:Boston Vets 3 (Nick) at Boston Vets 1 (Raz)
+END:VEVENT
+BEGIN:VEVENT
+UID:4d01ae55-ffc9-5335-b47a-81bfea80b7d1@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270331T230000Z
+DTEND:20270401T020000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 13
+SUMMARY:Boston Vets 1 (Raz) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:c1f05c0c-8da3-5867-ac9b-949df3883f2d@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270407T230000Z
+DTEND:20270408T020000Z
+LOCATION:Wilson American Citizens Club\, 500 N State St\, Clairton\, PA 15
+ 025
+DESCRIPTION:8 Ball Alliance\, Week 14
+SUMMARY:Boston Vets 3 (Nick) at WAC 1 (Bernie)
+END:VEVENT
+END:VCALENDAR

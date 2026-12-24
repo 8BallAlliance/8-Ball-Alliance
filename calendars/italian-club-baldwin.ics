@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//8 Ball Alliance//Schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Italian Club Baldwin (Mike)
+BEGIN:VEVENT
+UID:3cb82692-4bf3-50a3-8366-12e02d1a3903@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270107T000000Z
+DTEND:20270107T030000Z
+LOCATION:Blaine Hill BBQ @ Rostraver Airport\, 503 Airport Rd\, N Belle Ve
+ rnon\, PA 15012
+DESCRIPTION:8 Ball Alliance\, Week 1
+SUMMARY:Italian Club Baldwin (Mike) at Droopy's (Rat)
+END:VEVENT
+BEGIN:VEVENT
+UID:d2f09024-43e0-546f-a05c-7590477c5b0d@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270114T000000Z
+DTEND:20270114T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 2
+SUMMARY:Italian Club Baldwin (Mike) at Boston Vets 1 (Raz)
+END:VEVENT
+BEGIN:VEVENT
+UID:4665f338-be9a-54b1-b6bc-ff734f5bc058@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270121T000000Z
+DTEND:20270121T030000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 3
+SUMMARY:Boston Vets 2 (Jamie) at Italian Club Baldwin (Mike)
+END:VEVENT
+BEGIN:VEVENT
+UID:36ef29ff-312c-5552-a19c-0cc5b54bf182@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270128T000000Z
+DTEND:20270128T030000Z
+LOCATION:Market Street Saloon\, 100 S 2nd Ave\, Elizabeth\, PA 15037
+DESCRIPTION:8 Ball Alliance\, Week 4
+SUMMARY:Italian Club Baldwin (Mike) at Market Street (Pooch)
+END:VEVENT
+BEGIN:VEVENT
+UID:ff8f014f-3414-5f86-a28a-f2b75756c82a@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270204T000000Z
+DTEND:20270204T030000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 5
+SUMMARY:Boston Vets 3 (Nick) at Italian Club Baldwin (Mike)
+END:VEVENT
+BEGIN:VEVENT
+UID:1229f317-1761-5e9c-9f0f-194345566d8f@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270211T000000Z
+DTEND:20270211T030000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 6
+SUMMARY:WAC 1 (Bernie) at Italian Club Baldwin (Mike)
+END:VEVENT
+BEGIN:VEVENT
+UID:6a935c45-a9cb-59be-8e9c-013f26665cec@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270218T000000Z
+DTEND:20270218T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 7
+SUMMARY:Italian Club Baldwin (Mike) at Boston Vets 2 (Jamie)
+END:VEVENT
+BEGIN:VEVENT
+UID:e108e7c1-d6e4-5a51-adcf-247cb75eeb79@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270225T000000Z
+DTEND:20270225T030000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 8
+SUMMARY:Boston Vets 1 (Raz) at Italian Club Baldwin (Mike)
+END:VEVENT
+BEGIN:VEVENT
+UID:85abdb13-4d54-5a1b-b6e8-f8cdbfee3e8e@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270304T000000Z
+DTEND:20270304T030000Z
+LOCATION:Elizabeth Township Ex Servicemen's Association\, 5512 W Smithfiel
+ d St\, McKeesport\, PA 15135
+DESCRIPTION:8 Ball Alliance\, Week 9
+SUMMARY:Italian Club Baldwin (Mike) at Boston Vets 3 (Nick)
+END:VEVENT
+BEGIN:VEVENT
+UID:012b8a96-ab28-52fe-97f8-c4f3c2a5421f@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270311T000000Z
+DTEND:20270311T030000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 10
+SUMMARY:Droopy's (Rat) at Italian Club Baldwin (Mike)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa5a3e1f-40e5-592d-8848-2c361fac16a4@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270317T230000Z
+DTEND:20270318T020000Z
+LOCATION:Wilson American Citizens Club\, 500 N State St\, Clairton\, PA 15
+ 025
+DESCRIPTION:8 Ball Alliance\, Week 11
+SUMMARY:Italian Club Baldwin (Mike) at WAC 1 (Bernie)
+END:VEVENT
+BEGIN:VEVENT
+UID:ac6c322d-926b-5f38-b5fd-96653768efcc@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270324T230000Z
+DTEND:20270325T020000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 12
+SUMMARY:Market Street (Pooch) at Italian Club Baldwin (Mike)
+END:VEVENT
+BEGIN:VEVENT
+UID:92a20c87-f7ef-515b-ad2a-86a2d485a061@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270331T230000Z
+DTEND:20270401T020000Z
+LOCATION:Wilson American Citizens Club\, 500 N State St\, Clairton\, PA 15
+ 025
+DESCRIPTION:8 Ball Alliance\, Week 13
+SUMMARY:Italian Club Baldwin (Mike) at WAC 2 (Ed)
+END:VEVENT
+BEGIN:VEVENT
+UID:977af5bd-c893-5529-aa31-67530e295894@8ballalliance.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270407T230000Z
+DTEND:20270408T020000Z
+LOCATION:Italian American Club\, 5173 Spangler St\, Baldwin\, PA 15236
+DESCRIPTION:8 Ball Alliance\, Week 14
+SUMMARY:WAC 2 (Ed) at Italian Club Baldwin (Mike)
+END:VEVENT
+END:VCALENDAR
