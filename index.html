@@ -295,6 +295,12 @@
   .potwBoost{display:inline-block;min-width:38px;margin-left:6px;text-align:left;font-size:12.5px;font-weight:700;color:#1f7a44;}
   .potwEmpty{font-size:13px;color:var(--chalk-dim);}
   .wkSub{font-size:12px;font-weight:700;color:var(--stripe-red);padding:4px 14px 0;}
+  .poTotals{background:#e9f1ec;border-top:2px solid var(--navy);padding:10px 14px 14px;color:var(--chalk);}
+  .poTotHead{font-weight:700;font-size:15px;}
+  .poRounds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;margin:4px 0 10px;}
+  .poTotals span{display:block;font-size:13px;color:var(--chalk-dim);} .poRounds b{font-size:16px;}
+  .poSum{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:end;text-align:center;border-top:1px solid var(--line);padding-top:8px;}
+  .poSum b{font-size:22px;line-height:1.2;} .poSum i{font-style:normal;font-size:18px;line-height:1.5;color:var(--chalk-dim);}
   .wkGames td{vertical-align:top;}
   .wkGames td.w b{color:#15713a;}
   .wkGames td.l b{color:#c01f2b;}
@@ -361,13 +367,14 @@
   /* Team buttons at the top of every tab: each opens that team's roster. */
   .teamBar{position:relative;margin-top:16px;}
   .teamBar h2{margin:0 0 8px;font-size:15px;font-weight:700;color:#fff;font-family:inherit;line-height:1.3;}
+  .stMore{display:none;}
   .teamBtns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}
-  .teamBtns .teamBtn{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:7px 12px;border-radius:11px;background:#fff;color:#0b3d2e;box-shadow:0 3px 0 rgba(0,0,0,.35);text-decoration:none;font-size:16.5px;font-weight:700;line-height:1.15;}
-  .teamBtns .teamBtn small{font-size:14px;font-weight:500;color:#41564d;margin-top:2px;}
+  .teamBtns .teamBtn{display:flex;align-items:center;gap:10px;text-align:left;min-height:56px;padding:7px 12px;border-radius:11px;background:#fff;color:#0b3d2e;box-shadow:0 3px 0 rgba(0,0,0,.35);text-decoration:none;font-size:16.5px;font-weight:700;line-height:1.15;}
+  .teamBtns .teamBtn .ball{flex:none;--s:30px;} .teamBtns .teamBtn small{display:block;font-size:14px;font-weight:500;color:#41564d;margin-top:2px;}
   .teamBtns .teamBtn:hover{background:#fff0b8;color:#0b3d2e;}
   .teamBtns .teamBtn:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.35);}
   .teamBtns .teamBtn:focus-visible{outline:3px solid var(--cue-yellow);outline-offset:2px;border-radius:11px;}
-  @media (max-width:760px){.teamBtns{grid-template-columns:repeat(2,minmax(0,1fr));} .teamBtns .teamBtn{padding:7px 10px;font-size:16px;}}
+  @media (max-width:760px){.teamBtns{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,auto);grid-auto-flow:column;} .teamBtns .teamBtn{padding:7px 8px;gap:8px;font-size:16px;}}
   .rail{background:linear-gradient(#8a4a22,#6a3415 45%,#4a220c);border-top:3px solid #a9622f;box-shadow:0 8px 14px -6px rgba(3,30,21,.7);position:relative;}
   .rail::before{content:'';display:block;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16'%3E%3Cpath d='M60 4l8 5-8 5-8-5z' fill='%23fbeed3'/%3E%3C/svg%3E") center/120px 16px repeat-x;}
   nav.tabs{max-width:1040px;margin:0 auto;padding:6px 16px 14px;gap:6px;}
@@ -416,8 +423,11 @@
   .potwBar i{border-color:#6c7d75;}
   .potwBar i.on{background:var(--cue-yellow);border-color:#8a6400;}
   .potwBoost{font-size:14px;color:#0a6b38;}
-  .potwBar i.half{background:linear-gradient(90deg,var(--cue-yellow) 50%,#fff 50%);}
-  .potwGroup{font-size:16px;font-weight:700;color:#16211d;margin:12px 0 6px;}
+  .potwGroup{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:16px;font-weight:700;color:#16211d;margin:12px 0 6px;}
+  .potwGroup span{font-size:14px;font-weight:600;color:#3d3000;}
+  @media(min-width:761px){.potwGroup{justify-content:flex-start;}}
+  .potwKey{font-size:14px;color:#3d3000;margin-top:12px;}
+  .potwItem.small{padding:7px 14px;} .potwItem.small .potwName{font-size:16px;} .potwItem.small .potwRec b{font-size:22px;}
   .potwGroup:first-of-type{margin-top:0;}
   /* Weekly results, playoffs, race */
   .wkMatch,.poGames,.tnMatch{border-color:#b9cdc3;}
@@ -548,7 +558,8 @@
   .teamCols h3{margin:14px 0 4px;font-size:22px;color:var(--navy);}
   .nextUp{background:var(--cream);border:1.5px solid var(--cue-yellow);border-radius:10px;padding:10px 14px;margin-top:12px;font-size:18px;line-height:1.35;color:var(--navy);}
   .nextUp b,.nextUp span{display:block;}
-  .nextUp .bigBtn{display:none;margin-top:10px;}
+  .nuVenue{font-size:15px;margin-top:4px;} .nextUp .nuVenue :is(b,span){display:inline;}
+  .nextUp .plink,.scOpp .plink{font-weight:700;padding:6px 0;}
   .scRow{display:grid;grid-template-columns:104px 62px minmax(0,1fr);gap:10px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--line);font-size:17px;font-weight:700;color:var(--navy);line-height:1.2;}
   .scRow.next{background:var(--cream);}
   .scRow.po{grid-template-columns:104px minmax(0,1fr);}
@@ -578,12 +589,13 @@
   .poNum{flex:none;width:46px;text-align:right;color:var(--chalk);} #playoffBody .poScore{flex:none;width:46px;} #playoffBody .tnRow.win::after{content:none;} #playoffBody .poHead{min-height:0;font-size:13px;} #playoffBody .poHead .poScore{font-size:13px;}
   #playoffBody .tnName{white-space:normal;overflow:visible;} #playoffBody .poHome{display:inline-block;white-space:nowrap;}
   .congrats{margin:0 0 16px;padding:10px 14px;border-left:4px solid var(--cue-yellow);background:var(--cream);color:var(--chalk);font-size:17px;line-height:1.45;}
+  .pcTile .potwBoost:empty{display:none;} .pcNight{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:6px;max-width:150px;white-space:nowrap;font-variant-numeric:tabular-nums;} .pcNight b{color:var(--navy);text-align:right;}
   .pastWeeks{margin:12px 0;} .pastWeeks>summary{min-height:46px;padding:11px 14px;border:1.5px solid var(--navy);border-radius:9px;color:var(--navy);font-size:17px;font-weight:700;cursor:pointer;}
   #scheduleBody>.calAdd{max-width:420px;} #weeklyResultsGrid>.bigBtn,.seeResults{max-width:320px;margin-top:10px;}
   nav.tabs button[hidden],#weekSelector[hidden]{display:none;}
   @media (max-width:760px){
     .teamCols,.nwGrid,.fullSched{grid-template-columns:minmax(0,1fr);}
-    .nextWeek .bigBtn{max-width:none;} .nextUp .bigBtn{display:flex;}
+    .nextWeek .bigBtn{max-width:none;}
     .scRow{grid-template-columns:92px 56px minmax(0,1fr);gap:8px;padding:8px 2px;} .scRow.po{grid-template-columns:92px minmax(0,1fr);}
   }
   /* Tablets: let long names wrap so every column fits */
@@ -610,6 +622,7 @@
     th{white-space:normal;line-height:1.2;}
     td.teamname,#seasonstatsTable td,.tnFieldTable td{white-space:normal;}
     #teamsTable :is(th,td):nth-child(n+5),
+    .clsDef{display:none;} /* no Class column at this width */
     #playersTable :is(th,td):is(:nth-child(2),:nth-child(4),:nth-child(n+8)),
     .tnLive :is(th,td):is(:nth-child(3),:nth-child(5),:nth-child(7)),
     .tnFinalField :is(th,td):is(:nth-child(3),:nth-child(5),:nth-child(6),:nth-child(8),:nth-child(9)){display:none;}
@@ -634,6 +647,8 @@
     .wkGames td:nth-child(2)::before{content:'Rd 1';} .wkGames td:nth-child(3)::before{content:'Rd 2';} .wkGames td:nth-child(4)::before{content:'Rd 3';}
     .wkGames td:nth-child(5)::before{content:'Rd 4';} .wkGames td:nth-child(6)::before{content:'Rd 5';}
     #teamsTable td.teamname{font-size:14px;}
+    #teamsTable .stMore{display:grid;grid-template-columns:88px 66px;justify-content:center;gap:1px 4px;margin-top:4px;font-size:13px;font-weight:400;line-height:1.35;color:var(--chalk-dim);text-align:left;white-space:nowrap;}
+    @media(max-width:374px){#teamsTable .stMore{grid-template-columns:auto;}}
     #teamsTable .paidBadge{margin-left:2px;}
     #seasonstatsTable th:nth-child(3){width:33%;}
     #seasonstatsTable td.teamname{white-space:nowrap;font-size:14px;}
@@ -668,7 +683,7 @@
       </div>
       <label class="seasonPick">Season <select id="seasonSelect"></select></label>
     </div>
-    <nav class="teamBar" aria-labelledby="teamBarHead"><h2 id="teamBarHead">Tap a team for its roster</h2><div class="teamBtns" id="teamBtns"></div></nav>
+    <nav class="teamBar" aria-labelledby="teamBarHead"><h2 id="teamBarHead"></h2><div class="teamBtns" id="teamBtns"></div></nav>
     <div class="archiveBar" id="archiveBar" hidden><span id="archiveMsg"></span><button id="archiveBack" type="button"></button></div>
     <div class="sub" style="display:none;"><span id="seasonName">Fall 2026</span> season · <span id="seasonLabel">live</span></div>
     <a id="reviewDocLink" href="#" target="_blank" rel="noopener" class="reviewDocBtn" style="display:none;">📋 This Week's Captain Review</a>
@@ -676,7 +691,8 @@
 </div></div>
 <div class="rail">
   <nav class="tabs">
-    <button class="active" data-tab="teams">Team Standings</button>
+    <button class="active" data-tab="home">Home</button>
+    <button data-tab="standings">Season Standings</button>
     <button data-tab="schedule" id="scheduleTab">Schedule</button>
     <button data-tab="players">Player Historical Data</button>
     <button data-tab="seasonstats">Current Season Individual Stats</button>
@@ -687,14 +703,17 @@
 <div class="wrap">
   <div class="throughWeek" id="throughWeek"></div>
 
-  <div class="card" id="teamsCard">
-    <div class="cardhead">
-      <h2>Teams</h2>
-      <input type="text" id="teamSearch" placeholder="Search teams…">
-    </div>
+  <div class="card" id="homeCard">
     <div id="congrats"></div>
     <div id="nextMatches"></div>
     <div id="potwTeams"></div>
+  </div>
+
+  <div class="card" id="teamsCard">
+    <div class="cardhead">
+      <h2>Season Standings</h2>
+      <input type="text" id="teamSearch" placeholder="Search teams…">
+    </div>
     <table id="teamsTable">
       <thead><tr>
         <th data-key="rank">Rank</th>
@@ -748,7 +767,7 @@
       </tr></thead>
       <tbody></tbody>
     </table>
-    <div class="note"><b>Tap a player's name to open their player card.</b> Career numbers, carried across seasons. <span class="provisional" style="padding:0 4px;">Yellow</span> = newer player, with a handicap locked until they have played 15 games. Class goes by career average: A = 7.00+, B = 5.00–6.99, C = 4.99 and lower. <b>ATR</b> is the All-Time Ranking. It compiles a player's whole career in the league: regular season, team playoffs, Individual Tournament and Player of the Week nights. Players are ranked once they have 15 career games. <b>POTW Progress</b> fills with 5–0 and 4–0 nights, and each full bar gives ATR a boost.</div>
+    <div class="note"><b>Tap a player's name to open their player card.</b> Career numbers, carried across seasons. <span class="provisional" style="padding:0 4px;">Yellow</span> = newer player, with a handicap locked until they have played 15 games. <span class="clsDef"><b>Class</b> goes by career average: A = 7.00+, B = 5.00–6.99, C = 4.99 and lower.</span> <b>ATR</b> is the All-Time Ranking. It compiles a player's whole career in the league: regular season, team playoffs, Individual Tournament and Player of the Week. Players are ranked once they have 15 career games. <b>POTW Progress</b> fills with every 5–0 (+1.5), 4–0 (+1) and 4–1 (+0.25). Every 3 points fills the bar and gives ATR a boost.</div>
   </div>
 
   <div class="card" id="seasonstatsCard" style="display:none;">
@@ -949,13 +968,15 @@ const CURRENT_SEASON = {
     rules: ["Double elimination. Lose once and you move to the losers bracket. Lose twice and you're out.", "Who breaks: the better seed (lower seed number) breaks the first game of every match. After that, players alternate the break.", "Winners bracket: race to a set number of wins, by class — Class A 4, Class B 3, Class C 2. No handicaps.", "Losers bracket: every match is one game. Win and move on; lose and you're out.", "Final: winners-bracket champion vs. losers-bracket champion, raced like the winners bracket. If the losers-bracket champion wins, one more game decides it (sudden death).", "League rules apply to anything not covered here.", "No coaching — from anyone, at any time, during the tournament."],
   },
   // Finished ATR results: [rank, score] by player, and [bar fill, boosts] for POTW Progress. Entered with each update.
-  atr: {"MIKE R":[1,94.76],"JAMIE C":[2,88.43],"TOM L":[3,86.49],"KEITH G":[4,86.02],"ED B":[5,85.16],"CLYDE W":[6,83.26],"LANCE T":[7,83.21],"VOLT H":[8,83.05],"GARY W JR":[9,82.92],"AL K":[10,80.52],"KEITH S":[11,79.97],"BERNIE W":[12,75.98],"HECTOR P":[13,73.06],"RAZ S":[14,69.88],"MILKMAN M":[15,67.44],"POOCH P":[16,66.56],"CLINT W":[17,64.32],"ERIC R":[18,61.16],"YUBBA C":[19,61.06],"JIM S":[20,59.31],"EDDIE S":[21,57.92],"PAT B":[22,56.16],"RICK S":[23,55.26],"GEORGE B":[24,53.75],"NICK P":[25,53.25],"ROGER S":[26,53.09],"DROOPY M":[27,51.19],"PAUL O":[28,48.76],"DAN S":[29,47.31],"PETE S":[30,47.26],"ARON S":[31,47.18],"MIKE D":[32,45.88],"JOE V":[33,45.65],"AARON M":[34,45.36],"DON R":[35,44.42],"BILL W":[36,42.02],"JIM P":[37,41.2],"KRISTY C":[38,39.11],"TOM Y":[39,38.89],"ADRIAN C":[40,38.44],"JYLEEL H":[41,38.24],"KENNY Z":[42,38.12],"JIM L":[43,37.62],"TIM Z":[44,31.84],"JIM R":[45,31.25],"JAMIE T":[46,31.09],"JEFF H":[47,25.51],"KEN D":[48,24.46],"LOU B":[49,23.88],"TIM C":[50,22.93],"JEFF B":[51,21.7],"SAM M":[52,20.54],"JEFF W":[53,19.49],"SKINNEY":[54,18.87],"ANGIE N":[55,17.36],"DOMINICK S":[56,15.16]},
-  potw: {"VOLT H":[1.5,1],"MIKE R":[1.5,0],"LANCE T":[1,0],"JAMIE C":[1.5,0],"CLINT W":[1.5,0],"DON R":[1,0],"HECTOR P":[1.5,0],"KEITH S":[1.5,0],"KEITH G":[0,1],"CLYDE W":[1.5,0],"AL K":[1.5,1],"DAN S":[1.5,0],"MIKE D":[1.5,0],"GEORGE B":[0,1],"BILL W":[1.5,0],"JEFF K":[1.5,0],"JEFF H":[1.5,0]},
+  atr: {"MIKE R":[1,94.76],"KEITH G":[2,91],"JAMIE C":[3,90.92],"TOM L":[4,89.98],"ED B":[5,88.65],"KEITH S":[6,85.45],"LANCE T":[7,84.71],"AL K":[8,84.01],"CLYDE W":[9,83.26],"VOLT H":[10,83.05],"GARY W JR":[11,82.92],"HECTOR P":[12,78.04],"BERNIE W":[13,75.98],"POOCH P":[14,71.54],"MILKMAN M":[15,71.42],"RAZ S":[16,69.88],"CLINT W":[17,66.81],"ERIC R":[18,61.16],"YUBBA C":[19,61.06],"EDDIE S":[20,60.41],"JIM S":[21,59.31],"RICK S":[22,58.75],"NICK P":[23,57.23],"PAT B":[24,56.16],"GEORGE B":[25,53.75],"ROGER S":[26,53.09],"DAN S":[27,51.29],"DROOPY M":[28,51.19],"PAUL O":[29,48.76],"AARON M":[30,47.85],"PETE S":[31,47.26],"ARON S":[32,47.18],"MIKE D":[33,45.88],"JOE V":[34,45.65],"DON R":[35,44.42],"KENNY Z":[36,42.1],"BILL W":[37,42.02],"JIM P":[38,41.2],"JIM L":[39,41.11],"KRISTY C":[40,39.11],"TOM Y":[41,38.89],"ADRIAN C":[42,38.44],"JYLEEL H":[43,38.24],"TIM Z":[44,31.84],"JIM R":[45,31.25],"JAMIE T":[46,31.09],"KEN D":[47,26.96],"JEFF H":[48,25.51],"LOU B":[49,23.88],"TIM C":[50,22.93],"JEFF B":[51,21.7],"SAM M":[52,20.54],"JEFF W":[53,19.49],"SKINNEY":[54,18.87],"ANGIE N":[55,18.86],"DOMINICK S":[56,15.16]},
+  potw: {"VOLT H":[1.75,1],"MIKE R":[2.75,0],"RAZ S":[0.5,0],"LANCE T":[1.25,0],"JAMIE C":[2.25,0],"CLINT W":[2,0],"AARON M":[0.25,0],"EDDIE S":[0.5,0],"JOE V":[0.25,0],"DON R":[1,0],"HECTOR P":[2.5,0],"KEITH S":[0,1],"KEITH G":[0,1],"NICK P":[0.5,0],"MILKMAN M":[0.5,0],"PAT B":[0.5,0],"CLYDE W":[2.25,0],"BERNIE W":[0.25,0],"ED B":[0.75,0],"TOM L":[0.75,0],"AL K":[1.75,1],"RICK S":[0.5,0],"DAN S":[2.25,0],"KENNY Z":[0.75,0],"MIKE D":[2,0],"ARON S":[0.5,0],"GEORGE B":[0.75,1],"BILL W":[2,0],"JEFF K":[1.5,0],"JIM S":[2.25,0],"JEFF H":[1.5,0],"BEAU Z":[0.25,0]},
+  // Last season's final standings, used to order the team buttons until this season's first results are in.
+  lastFinish: ["Market Street (Pooch)", "WAC 2 (Ed)", "Boston Vets 3 (Nick)", "Boston Vets 2 (Jamie)", "WAC 1 (Bernie)", "Droopy's (Rat)", "Boston Vets 1 (Raz)", "Italian Club Baldwin (Mike)"],
   // Last season's winner, shown above the standings until this season's first results are in.
   congrats: {"team": "Market Street (Pooch)", "text": "Unified champions of Fall 2026, regular season and postseason."},
-  // Undefeated nights from FINISHED seasons as [5-0 nights, 4-0 nights]. This season's are counted from the weekly
+  // Player of the Week nights from FINISHED seasons as [5-0, 4-0, 4-1]. This season's are counted from the weekly
   // results, so add a season here only once it is archived.
-  potwHistory: [{name:'Fall 2026', awards:{"AL K": [3, 0], "VOLT H": [3, 0], "GEORGE B": [2, 0], "KEITH G": [2, 0], "BILL W": [1, 0], "CLINT W": [1, 0], "CLYDE W": [1, 0], "DAN S": [1, 0], "HECTOR P": [1, 0], "JAMIE C": [1, 0], "JEFF H": [1, 0], "JEFF K": [1, 0], "KEITH S": [1, 0], "MIKE D": [1, 0], "MIKE R": [1, 0], "DON R": [0, 1], "LANCE T": [0, 1]}}],
+  potwHistory: [{name:'Fall 2026', awards:{"AL K": [3, 0, 1], "VOLT H": [3, 0, 1], "GEORGE B": [2, 0, 3], "KEITH G": [2, 0, 0], "KEITH S": [1, 0, 6], "MIKE R": [1, 0, 5], "HECTOR P": [1, 0, 4], "CLYDE W": [1, 0, 3], "DAN S": [1, 0, 3], "JAMIE C": [1, 0, 3], "BILL W": [1, 0, 2], "CLINT W": [1, 0, 2], "MIKE D": [1, 0, 2], "JEFF H": [1, 0, 0], "JEFF K": [1, 0, 0], "LANCE T": [0, 1, 1], "DON R": [0, 1, 0], "JIM S": [0, 0, 9], "ED B": [0, 0, 3], "KENNY Z": [0, 0, 3], "TOM L": [0, 0, 3], "ARON S": [0, 0, 2], "EDDIE S": [0, 0, 2], "MILKMAN M": [0, 0, 2], "NICK P": [0, 0, 2], "PAT B": [0, 0, 2], "RAZ S": [0, 0, 2], "RICK S": [0, 0, 2], "AARON M": [0, 0, 1], "BEAU Z": [0, 0, 1], "BERNIE W": [0, 0, 1], "JOE V": [0, 0, 1]}}],
 };
 // A match may also carry game-by-game results. Each player can have
 //   "games": [{"r":1,"opp":"NICK P","off":10,"def":6}, ...]   one entry per round actually played
@@ -1055,20 +1076,19 @@ function playersOfWeek(week){
     a.won += p.won; a.loss += p.loss; a.off += p.off; a.def += p.def;
   })));
   const full = Object.values(by).filter(p => p.won + p.loss >= POTW_MIN_GAMES);
-  return full.filter(p => p.loss === 0).sort((a,b) => b.won - a.won || (b.off-b.def) - (a.off-a.def) || a.name.localeCompare(b.name));
+  return full.filter(potwKind).sort((a,b) => b.won - a.won || a.loss - b.loss || (b.off-b.def) - (a.off-a.def) || a.name.localeCompare(b.name));
 }
 function weekNumbers(){ return Object.keys(WEEKLY_RESULTS).map(Number).filter(n => (WEEKLY_RESULTS[n].matches || []).length).sort((a,b) => a-b); }
 function renderPotw(elId, w){
   const el = document.getElementById(elId), wk = WEEKLY_RESULTS[w];
   if(!wk){ el.innerHTML = elId === 'potwTeams' ? '<div class="potw"><div class="potwHead">POTW (Player of the Week)</div><div class="potwEmpty">The first one is posted here after Week 1 results are in.</div></div>' : ''; return; }
   const ps = playersOfWeek(wk);
-  if(!ps.length){ el.innerHTML = `<div class="potw"><div class="potwHead">${elId === 'potwTeams' ? 'POTW (Player of the Week)' : 'POTW'} <span>Week ${w} · ${esc((wk.date || '').replace(/-/g,'/'))}</span></div><div class="potwEmpty">No 5–0 or 4–0 players this week.</div></div>`; return; }
-  const of = k => ps.filter(p => undefeatedKind(p) === k);
-  const groups = [['5–0 nights', of('five')], ['4–0 nights', of('four')]].filter(g => g[1].length);
-  el.innerHTML = `<div class="potw"><div class="potwHead">${elId === 'potwTeams' ? 'POTW (Player of the Week)' : 'POTW'} <span>Week ${w} · ${esc((wk.date || '').replace(/-/g,'/'))}</span></div>${groups.map(([title, list]) => `<div class="potwGroup">${title}</div><div class="potwGrid">${list.map(p => {
+  if(!ps.length){ el.innerHTML = `<div class="potw"><div class="potwHead">${elId === 'potwTeams' ? 'POTW (Player of the Week)' : 'POTW'} <span>Week ${w} · ${esc((wk.date || '').replace(/-/g,'/'))}</span></div><div class="potwEmpty">No 5–0, 4–0 or 4–1 players this week.</div></div>`; return; }
+  const groups = POTW_KINDS.map(k => [k, ps.filter(p => potwKind(p) === k)]).filter(g => g[1].length);
+  el.innerHTML = `<div class="potw"><div class="potwHead">${elId === 'potwTeams' ? 'POTW (Player of the Week)' : 'POTW'} <span>Week ${w} · ${esc((wk.date || '').replace(/-/g,'/'))}</span></div>${groups.map(([k, list]) => `<div class="potwGroup">${k.label}<span>${potwPts(k.pts)} POTW Progress</span></div><div class="potwGrid">${list.map(p => {
     const d = p.off - p.def;
-    return `<div class="potwItem"><div><div class="potwName">${playerLink(p.name)}</div><div class="potwTeam">${esc(p.team)}</div></div><div class="potwRec"><b>${p.won}–${p.loss}</b><div class="potwBalls">Balls ${p.off}–${p.def} (${d > 0 ? '+' : ''}${d})</div></div></div>`;
-  }).join('')}</div>`).join('')}</div>`;
+    return `<div class="potwItem${k.key === 'fourOne' ? ' small' : ''}"><div><div class="potwName">${playerLink(p.name)}</div><div class="potwTeam">${esc(p.team)}</div></div><div class="potwRec"><b>${p.won}–${p.loss}</b><div class="potwBalls">Balls ${p.off}–${p.def} (${d > 0 ? '+' : ''}${d})</div></div></div>`;
+  }).join('')}</div>`).join('')}<div class="potwKey">Every ${POTW_BAR} points of POTW Progress earns an ATR boost.</div></div>`;
 }
 
 function winPctPill(v){
@@ -1131,7 +1151,7 @@ function renderTeams(){
   tbody.innerHTML = rows.map(t => `
     <tr class="${standingsOrder && PRIZE_POOL && t.rank === PRIZE_POOL.playoffSpots ? 'playoffCut' : ''}">
       <td class="rank">${ball(t.rank)}</td>
-      <td class="teamname">${teamLink(t.name)}${paidMark(t.name)}</td>
+      <td class="teamname">${teamLink(t.name)}${paidMark(t.name)}${t.weeksPlayed ? `<div class="stMore"><span>Pts lost <b>${t.pointsLost}</b></span><span>Ball ct <b>${t.ballCount}</b></span><span>Games won <b>${t.gamesWon}</b></span><span>Weeks <b>${t.weeksPlayed}</b></span></div>` : ''}</td>
       <td class="num">${t.weeksPlayed ? winPctPill(t.winpct) : '—'}</td>
       <td class="num">${t.pointsWon}</td>
       <td class="num">${t.pointsLost}</td>
@@ -1205,6 +1225,15 @@ function poCard(m){
     ${extra.length ? `<div class="tnMeta" style="border-top:1px solid var(--line);border-bottom:0;">${extra.join(' · ')}</div>` : ''}
   </div>`;
 }
+// A team's balls by round, then balls + handicap = total for the match.
+function poMatchTotals(m, side){
+  const K = side.toUpperCase(), balls = m['balls' + K], total = m['score' + K];
+  if(balls == null || total == null) return '';
+  const byRound = [1,2,3,4,5].map(r => m['players' + K].reduce((n, p) => n + ((p.games.find(g => g.r === r) || {}).off || 0), 0));
+  return `<div class="poTotals"><div class="poTotHead">Team balls</div>
+    <div class="poRounds">${byRound.map((n,i) => `<div><span>Rd ${i+1}</span><b>${n}</b></div>`).join('')}</div>
+    <div class="poSum"><div><span>Balls</span><b>${balls}</b></div><i>+</i><div><span>Handicap</span><b>${total - balls}</b></div><i>=</i><div><span>Total</span><b>${total}</b></div></div></div>`;
+}
 function renderPlayoffs(){
   const el = document.getElementById('playoffBody'); if(!el) return;
   if(!TEAM_PLAYOFFS){ el.innerHTML = ''; return; }
@@ -1227,7 +1256,7 @@ function renderPlayoffs(){
       <div><div class="poColHead">Finals · ${esc(M('FINAL').date)}</div>${poCard(M('FINAL'))}${poCard(M('3RD'))}</div>
     </div>
     ${TEAM_PLAYOFFS.matches.filter(m => m.playersA).map(m => `<details class="poGames"><summary>${esc(m.round)}: game by game</summary>
-      ${[['a','playersA'],['b','playersB']].map(([k,ps]) => `<div class="wkTeamBand">${esc(poSide(m[k]).name)}</div>${wkGameTable(m[ps])}`).join('')}${wkGameNotes(m)}</details>`).join('')}
+      ${[['a','playersA'],['b','playersB']].map(([k,ps]) => `<div class="wkTeamBand">${esc(poSide(m[k]).name)}</div>${wkGameTable(m[ps])}${poMatchTotals(m, k)}`).join('')}${wkGameNotes(m)}</details>`).join('')}
     <div class="poRules"><b>Playoff format:</b> Top 4 teams: 1 vs 4 and 2 vs 3. <b>The better seed is the home team</b> in every playoff match. Matches are played the same way as the regular season (5 rounds). <b>The team with the higher Total Ball Count advances.</b> There are no points for winning a round. Rounds are kept only for substitutions and for each round's handicap, which counts toward the Total Ball Count. Playoff games don't change anyone's handicap or season stats.<br>
     <b>Tie:</b> If Total Ball Count is tied, the match goes to a <b>sudden-death game</b>. Each captain picks one player, the <b>home team breaks</b>, and the winner's team advances.<br>
     All other play follows the <a href="https://8ballalliance.com/league-handbook" target="_blank" rel="noopener">League Handbook</a>.</div>
@@ -1257,16 +1286,18 @@ function renderPlayers(){
     </tr>`).join('');
 }
 
-// Player of the Week (POTW): only undefeated nights count. A 4-1 is never shown or scored.
+// Player of the Week (POTW): what each kind of night adds to POTW Progress. 3 points fill the bar.
 const POTW_BAR = 3;
-function undefeatedKind(p){ return p.loss === 0 && p.won >= 5 ? 'five' : p.loss === 0 && p.won === 4 ? 'four' : ''; }
+const POTW_KINDS = [{key:'five', label:'5–0', won:5, loss:0, pts:1.5}, {key:'four', label:'4–0', won:4, loss:0, pts:1}, {key:'fourOne', label:'4–1', won:4, loss:1, pts:0.25}];
+function potwKind(p){ return POTW_KINDS.find(k => p.won === k.won && p.loss === k.loss); }
+const potwPts = n => `+${n}`;
 function potwAwards(){
-  const n = {}, at = name => n[name] || (n[name] = {five:0, four:0});
-  (VIEW.potwHistory || []).forEach(s => Object.entries(s.awards).forEach(([name, [five, four]]) => { at(name).five += five; at(name).four += four; }));
+  const n = {}, at = name => n[name] || (n[name] = {five:0, four:0, fourOne:0});
+  (VIEW.potwHistory || []).forEach(s => Object.entries(s.awards).forEach(([name, counts]) => POTW_KINDS.forEach((k, i) => { at(name)[k.key] += counts[i] || 0; })));
   weekNumbers().forEach(w => {
-    const week = {}; // one award per player per week
-    playersOfWeek(WEEKLY_RESULTS[w]).forEach(p => { const k = undefeatedKind(p); if(k && week[p.name] !== 'five') week[p.name] = k; });
-    Object.entries(week).forEach(([name, k]) => { at(name)[k]++; });
+    const week = {}; // one award per player per week, the best one
+    playersOfWeek(WEEKLY_RESULTS[w]).forEach(p => { const k = potwKind(p); if(!week[p.name] || k.pts > week[p.name].pts) week[p.name] = k; });
+    Object.entries(week).forEach(([name, k]) => { at(name)[k.key]++; });
   });
   return n;
 }
@@ -1276,7 +1307,7 @@ function computeATR(players){
   players.forEach(p => {
     [p.atrRank, p.atr] = (VIEW.atr || {})[p.name] || [null, null];
     [p.potwFill, p.potwBoosts] = (VIEW.potw || {})[p.name] || [0, 0];
-    p.potwNights = awards[p.name] || {five:0, four:0};
+    p.potwNights = awards[p.name] || {five:0, four:0, fourOne:0};
   });
 }
 // Progress toward the next boost (empties after each one), plus the boost earned so far.
@@ -1284,7 +1315,7 @@ function potwBar(p){
   const n = p.potwFill || 0, label = 'Progress toward the next ATR boost';
   return `<span class="potwBar" role="img" aria-label="${label}" title="${label}">${Array.from({length:POTW_BAR}, (_, i) => {
     const f = Math.max(0, Math.min(1, n - i));
-    return `<i${f === 1 ? ' class="on"' : f ? ' class="on half"' : ''}></i>`;
+    return `<i${f === 1 ? ' class="on"' : f ? ` class="on" style="background:linear-gradient(90deg,var(--cue-yellow) ${f * 100}%,#fff ${f * 100}%)"` : ''}></i>`;
   }).join('')}</span><span class="potwBoost">${p.potwBoosts ? `${p.potwBoosts} boost${p.potwBoosts > 1 ? 's' : ''}` : ''}</span>`;
 }
 function atrCell(p){
@@ -1294,6 +1325,7 @@ function atrCell(p){
 
 // League class definition (confirmed 12/1/26): A = 7.00 and higher, B = 5.00–6.99, C = 4.99 and lower.
 // Class is derived from each player's CAREER decimal average at load time, so these two numbers are the only place to change it.
+const CLASS_NOTE = '<b>Class</b> goes by career average: A = 7.00+, B = 5.00–6.99, C = 4.99 and lower.'; // only where a Class column shows
 const CLASS_A_MIN = 7.0;   // avg >= 7.00 -> A
 const CLASS_B_MIN = 5.0;   // avg >= 5.00 -> B, otherwise C
 function classFor(avg){
@@ -1335,9 +1367,15 @@ function teamLink(name, S = VIEW){
   return S.teamNames.includes(name) ? `<button type="button" class="plink" data-team="${esc(name)}" data-season="${esc(S.id)}" title="See roster and schedule">${esc(name)}</button>` : esc(name);
 }
 function renderTeamButtons(){
-  document.getElementById('teamBtns').innerHTML = VIEW.teamNames.slice().sort((a,b) => a.localeCompare(b)).map(t => {
+  // In standings order. Until the first results are in, the order is last season's finish.
+  const ranks = {}, started = VIEW.teams.some(t => t.rank != null);
+  if(started) VIEW.teams.forEach(t => { ranks[t.name] = t.rank; });
+  else (VIEW.lastFinish || []).forEach((name, i) => { ranks[name] = i + 1; });
+  const teams = VIEW.teamNames.slice().sort((a,b) => (ranks[a] || 99) - (ranks[b] || 99) || a.localeCompare(b));
+  document.getElementById('teamBarHead').textContent = `${started ? 'Teams by place' : VIEW.lastFinish ? "Teams by last season's finish" : 'Teams'}. Tap one for its roster.`;
+  document.getElementById('teamBtns').innerHTML = teams.map(t => {
     const [, name, captain] = t.match(/^(.*?)(?: \((.*)\))?$/);
-    return `<button type="button" class="plink teamBtn" data-team="${esc(t)}" data-season="${esc(VIEW.id)}">${esc(name)}${captain ? `<small>${esc(captain)}</small>` : ''}</button>`;
+    return `<button type="button" class="plink teamBtn" data-team="${esc(t)}" data-season="${esc(VIEW.id)}">${ranks[t] ? ball(ranks[t]) : ''}<span>${esc(name)}${captain ? `<small>${esc(captain)}</small>` : ''}</span></button>`;
   }).join('');
 }
 async function openTeamRoster(team, seasonId){
@@ -1362,7 +1400,7 @@ async function openTeamRoster(team, seasonId){
     ['Place', t.rank], ['Win %', (100 * t.winpct).toFixed(1) + '%'], ['Points won', t.pointsWon], ['Points lost', t.pointsLost],
     ['Ball count', t.ballCount.toLocaleString('en-US')], ['Games won', t.gamesWon], ['Weeks played', t.weeksPlayed]
   ].map(([k,v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
-  body.innerHTML = `${next ? `<div class="nextUp"><b>Next match: ${esc(schedDate(next.date))}, ${schedTime(S)}</b><span>${next.home ? 'Home vs' : 'Away at'} ${esc(next.opp)}</span><button type="button" class="bigBtn" onclick="document.getElementById('teamSched').scrollIntoView({behavior:'smooth'})">See all matches</button></div>` : ''}
+  body.innerHTML = `${next ? `<div class="nextUp"><b>Next match: ${esc(schedDate(next.date))}, ${schedTime(S).replace(' ', '\u00a0')}</b><span>${next.home ? 'Home vs' : 'Away at'} ${teamLink(next.opp, S)}</span>${VENUE_ADDRESS[next.venue] ? `<div class="nuVenue">${venueLink(next.venue)}</div>` : ''}</div>` : ''}
     <div class="teamCols"><section><h3>Roster</h3>${roster}${stats}</section>
     <section id="teamSched"><h3>Schedule</h3>${S.schedule ? calendarAdd(teamSlug(team), 'this team') : ''}${teamScheduleRows(matches, next, S)}</section></div>`;
   if(!box.open) box.showModal();
@@ -1395,7 +1433,7 @@ function teamScheduleRows(matches, next, S){
   if(!matches.length) return '<div class="phNote" style="border:0;">The schedule is not set yet.</div>';
   return matches.map(m => {
     const [us, them] = m.score || [];
-    return `<div class="scRow${m === next ? ' next' : ''}"><div class="scWhen">${esc(schedDate(m.date))}<small>Week ${m.week}</small></div><span class="scTag ${m.home ? 'home' : 'away'}">${m.home ? 'Home' : 'Away'}</span><div class="scOpp">${esc(m.opp)}${m.score ? `<small class="${us > them ? 'won' : ''}">${us > them ? 'Won' : us < them ? 'Lost' : 'Tied'} ${us}–${them}</small>` : `<small>${VENUE_ADDRESS[m.venue] ? venueLink(m.venue) : `at ${esc(m.venue)}`}</small>`}</div></div>`;
+    return `<div class="scRow${m === next ? ' next' : ''}"><div class="scWhen">${esc(schedDate(m.date))}<small>Week ${m.week}</small></div><span class="scTag ${m.home ? 'home' : 'away'}">${m.home ? 'Home' : 'Away'}</span><div class="scOpp">${teamLink(m.opp, S)}${m.score ? `<small class="${us > them ? 'won' : ''}">${us > them ? 'Won' : us < them ? 'Lost' : 'Tied'} ${us}–${them}</small>` : `<small>${VENUE_ADDRESS[m.venue] ? venueLink(m.venue) : `at ${esc(m.venue)}`}</small>`}</div></div>`;
   }).join('') + (S.schedule ? S.schedule.playoffs.map(p => `<div class="scRow po"><div class="scWhen">${esc(schedDate(p.date))}</div><div class="scOpp">${esc(p.name)}</div></div>`).join('') : '');
 }
 // Where a match is played. Opens Apple Maps on an iPhone, iPad or Mac, and Google Maps everywhere else.
@@ -1425,7 +1463,7 @@ function renderNextMatches(){
 function renderSchedule(){
   const S = VIEW, tab = document.getElementById('scheduleTab');
   tab.hidden = !S.schedule;
-  if(!S.schedule){ if(tab.classList.contains('active')) document.querySelector('nav.tabs [data-tab=teams]').click(); return; }
+  if(!S.schedule){ if(tab.classList.contains('active')) document.querySelector('nav.tabs [data-tab=home]').click(); return; }
   const today = leagueToday(), all = seasonMatches(S);
   const weeks = S.schedule.weeks.map(w => ({...w, list: all.filter(m => m.week === w.week)}));
   const isPast = w => w.date < today || w.list.every(m => m.result);
@@ -1667,7 +1705,7 @@ function playerCard(p, seasons){
   return `<div class="pcGrid">${
     tile('Current Team', teamLink(p.team, CURRENT_SEASON), '')}${
     tile('ATR', p.atr != null ? `#${p.atrRank}` : '\u2014', p.atr != null ? `Score ${p.atr.toFixed(2)}` : 'Ranked at 15 career games', 'num')}${
-    tile('POTW Progress', potwBar(p), `5–0 nights: ${(p.potwNights || {}).five || 0} · 4–0 nights: ${(p.potwNights || {}).four || 0}`, 'hot')}${
+    tile('POTW Progress', potwBar(p), POTW_KINDS.map(k => `<span class="pcNight"><span>${k.label}</span><span>${potwPts(k.pts)}</span><b>${(p.potwNights || {})[k.key] || 0}×</b></span>`).join(''), 'hot')}${
     tile(`${esc(S.name)} Seed / Class`, `${seed ? '#' + seed : '\u2014'} ${classPill(cls)}`, !q || !q.gamesPlayed ? 'No matches this season' : `${(100 * q.winpct).toFixed(1)}% wins${seed ? '' : ` · seeded at ${SEED_MIN_GAMES} games`}`, 'num')}</div>`;
 }
 let phRequest = 0;
@@ -1753,10 +1791,11 @@ function setupSorting(tableId, which, renderFn){
 function showCards(){
   const tab = document.querySelector('nav.tabs button.active').dataset.tab;
   const show = (id, on) => { document.getElementById(id).style.display = on ? 'block' : 'none'; };
-  show('teamsCard', tab==='teams');
-  show('prizeCard', tab==='teams' && !!PRIZE_POOL);
-  show('playoffCard', tab==='teams' && !!TEAM_PLAYOFFS);
-  show('raceCard', tab==='teams' && PLAYOFF_RACE.show);
+  show('homeCard', tab==='home');
+  show('teamsCard', tab==='standings');
+  show('prizeCard', tab==='standings' && !!PRIZE_POOL);
+  show('playoffCard', tab==='standings' && !!TEAM_PLAYOFFS);
+  show('raceCard', tab==='standings' && PLAYOFF_RACE.show);
   ['schedule','players','seasonstats','weeklyresults','tournament'].forEach(t => show(t + 'Card', tab===t));
 }
 document.querySelectorAll('nav.tabs button').forEach(btn => {
@@ -2193,7 +2232,7 @@ function tnRenderLiveSeeds(){
   const row = p => `<tr><td class="rank">${p.seed ? ball(p.seed) : '\u2014'}</td><td class="teamname">${playerLink(p.name)}</td><td>${teamLink(p.team)}</td><td class="num">${pct(p.winpct)}</td><td class="num">${p.won}\u2013${p.lost}</td><td>${classPill(p.cls)}</td><td class="num">${T.races[p.cls] || ''}</td><td>${p.seed ? '<span class="tnBadge final">Qualified</span>' : `<span class="tnBadge ready">${SEED_MIN_GAMES - p.gamesPlayed} more game${SEED_MIN_GAMES - p.gamesPlayed === 1 ? '' : 's'}</span>`}</td></tr>`;
   const wk = weekNumbers().pop();
   return `<div style="overflow-x:auto;"><table class="tnFieldTable tnLive"><thead><tr><th>Seed</th><th>Player</th><th>Team</th><th>Win %</th><th>Won\u2013Lost</th><th>Class</th><th>Race To</th><th>Status</th></tr></thead><tbody>${[...T.players, ...T.waiting].map(row).join('')}</tbody></table></div>
-    <div class="note"><b>Live seeds${wk ? ` through Week ${wk}` : ''}.</b> ${T.entrants ? 'Players signed up so far.' : 'Everyone who has played this season.'} Seeded by win %, ties to the higher average, after ${SEED_MIN_GAMES} games. Class comes from the career average and sets the race.</div>`;
+    <div class="note"><b>Live seeds${wk ? ` through Week ${wk}` : ''}.</b> ${T.entrants ? 'Players signed up so far.' : 'Everyone who has played this season.'} Seeded by win %, ties to the higher average, after ${SEED_MIN_GAMES} games. ${CLASS_NOTE} Class sets the race.</div>`;
 }
 
 function prepareStats(){
